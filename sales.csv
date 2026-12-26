@@ -1,0 +1,11 @@
+order_id,city,product,amount,status
+1001,Kolkata,keyboard,2499,completed
+1002,Pune,monitor,12999,completed
+1003,Kolkata,mouse,999,completed
+1004,Bengaluru,laptop stand,3499,completed
+1005,Pune,keyboard,2499,refunded
+1006,Kolkata,monitor,11999,completed
+1007,Delhi,mouse,1299,completed
+1008,Bengaluru,headphones,5999,completed
+1009,Pune,headphones,5499,completed
+1010,Kolkata,headphones,6499,completed
