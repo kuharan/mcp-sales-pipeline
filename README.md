@@ -1,12 +1,14 @@
 # MCP Sales Pipeline
 
-An MCP server in Python that gives an AI agent typed tools for a small sales data pipeline. The agent calls tools instead of touching the data directly.
+![Editor and terminal](screenshot.jpg)
 
-## Tools
+An MCP server in Python that gives an AI agent typed tools for a small sales data pipeline.
 
-- `pipeline_status`: row count, completed revenue, and orders by city
-- `city_revenue(city)`: completed revenue and order count for one city
-- `top_orders(limit=3)`: highest value completed orders
+It uses `MCPServer` from the official Model Context Protocol Python SDK (`mcp[cli]==2.4.1`) over stdio and exposes 3 tools:
+
+- `pipeline_status`: total orders, completed orders, completed revenue
+- `city_revenue(city)`: completed orders and revenue for one city
+- `top_orders(limit)`: the highest-value completed orders
 
 Schemas come from the Python type hints on each function.
 
